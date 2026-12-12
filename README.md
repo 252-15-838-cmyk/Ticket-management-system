@@ -10,37 +10,45 @@ The main aim of the project is to use the basic OOP concepts (encapsulation, inh
 
 ## 2. Team Members
 
-> Fill in the details of each team member. Add or remove rows as needed.
-
-| Full Name | Student ID | Contact Details (Phone / Email) |
+| Full Name | Student ID | Contact Details (Phone) |
 |---|---|---|
-| Member 1 name | ID | Phone / Email |
-| Member 2 name | ID | Phone / Email |
-| Member 3 name | ID | Phone / Email |
+| Sreedam Ghosh Sohag | 252-15-838 | 01740812840 |
+| Mahatab Hasan | 252-15-860 | 01736520402 |
+| Abdulla Bin Al Hasan | 252-15-883 | 01321083250 |
+| Ananta Saha | 252-15-648 | 01825916071 |
+| Rashed | 252-15-545 | 01770419411 |
+
+### Task Allocation
+
+| Name | ID | Task |
+|---|---|---|
+| Mahatab Hasan | 252-15-860 | Develop the Passenger class: fields, constructor, getters, `displayInfo()` and the overloaded `bookTicket()` methods. Connect passenger booking with Ticket. |
+| Ananta Saha | 252-15-648 | Develop the Ticket, Helicopter and Airplane classes: ticket details, fare/destination methods, class-specific attributes/methods, and override `displayInfo()` where required. |
+| Abdulla Bin Al Hasan | 252-15-883 | Develop the Transport base class and the AirVehicle, LandVehicle and WaterVehicle subclasses. Add constructors and `displayInfo()` overriding; maintain the inheritance structure. |
+| Rashed | 252-15-545 | Develop the Payment class: payment creation, confirmation and display methods. Test the Ticket-Payment association. |
+| Sreedam Ghosh Sohag | 252-15-838 | Develop the Ship, Boat, Bus and Train classes; integrate all classes, prepare/run Main, test runtime polymorphism and overall output, and help compile the project documentation. |
 
 ## 3. Work Distribution
 
-> Write the name of the member who implemented each class in the last column.
-
 | Class / File | Type | Purpose | Implemented by |
 |---|---|---|---|
-| Passenger | Class | Stores passenger details and books tickets | Member name |
-| Ticket | Class | Stores ticket details (ID, destination, fare) | Member name |
-| Payment | Class | Makes, confirms and displays a payment | Member name |
-| PassengerInterface | Interface | Contract for the Passenger class | Member name |
-| TicketInterface | Interface | Contract for the Ticket class | Member name |
-| PaymentInterface | Interface | Contract for the Payment class | Member name |
-| Transport | Parent class | Base class of all vehicles | Member name |
-| LandVehicle | Child class | Parent of Bus and Train | Member name |
-| WaterVehicle | Child class | Parent of Ship and Boat | Member name |
-| AirVehicle | Child class | Parent of Airplane and Helicopter | Member name |
-| Bus | Child class | Land vehicle with its own `drop()` method | Member name |
-| Train | Child class | Land vehicle with its own `start()` method | Member name |
-| Ship | Child class | Water vehicle with its own `sail()` method | Member name |
-| Boat | Child class | Water vehicle (only overrides `displayInfo`) | Member name |
-| Airplane | Child class | Air vehicle with its own `takeOFF()` method | Member name |
-| Helicopter | Child class | Air vehicle with its own `takeOFF()` method | Member name |
-| Main | Main class | Creates the objects and runs the program | Member name |
+| Passenger | Class | Stores passenger details and books tickets | Mahatab Hasan |
+| Ticket | Class | Stores ticket details (ID, destination, fare) | Ananta Saha |
+| Payment | Class | Makes, confirms and displays a payment | Rashed |
+| PassengerInterface | Interface | Contract for the Passenger class | Mahatab Hasan |
+| TicketInterface | Interface | Contract for the Ticket class | Ananta Saha |
+| PaymentInterface | Interface | Contract for the Payment class | Rashed |
+| Transport | Parent class | Base class of all vehicles | Abdulla Bin Al Hasan |
+| LandVehicle | Child class | Parent of Bus and Train | Abdulla Bin Al Hasan |
+| WaterVehicle | Child class | Parent of Ship and Boat | Abdulla Bin Al Hasan |
+| AirVehicle | Child class | Parent of Airplane and Helicopter | Abdulla Bin Al Hasan |
+| Bus | Child class | Land vehicle with its own `drop()` method | Sreedam Ghosh Sohag |
+| Train | Child class | Land vehicle with its own `start()` method | Sreedam Ghosh Sohag |
+| Ship | Child class | Water vehicle with its own `sail()` method | Sreedam Ghosh Sohag |
+| Boat | Child class | Water vehicle (only overrides `displayInfo`) | Sreedam Ghosh Sohag |
+| Airplane | Child class | Air vehicle with its own `takeOFF()` method | Ananta Saha |
+| Helicopter | Child class | Air vehicle with its own `takeOFF()` method | Ananta Saha |
+| Main | Main class | Creates the objects and runs the program | Sreedam Ghosh Sohag |
 
 ## 4. Project Structure
 
